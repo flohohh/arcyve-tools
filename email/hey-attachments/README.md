@@ -1,25 +1,25 @@
 <a href="../../README.md"><img src="../../assets/header.png" alt="arcyve tools" width="420"></a>
 
-# Attachments missing from a HEY email export
+# Add large attachments to your HEY email export
 
-HEY exports all your email as one MBOX file. When the attachments of a message you **sent** are too large, the export holds links to HEY instead of the files. The links still work today, but the files themselves are not in your archive.
+HEY exports all your email as one MBOX file. Attachments over 20 MB in messages you **sent** are not included, as HEY says on its export page. The export has links to these files instead.
 
-`hey_attachments.py` finds these messages, downloads the files and writes a complete copy of each message.
+`hey_attachments.py` adds what the export leaves out. It finds these messages, downloads the files behind the links and writes a complete copy of each message, so the files are in your archive as well.
 
 ## Results from the hands-on test
 
 Florian ran the script on a HEY export with 55,025 messages on 27 December 2026:
 
-- 2 of 1,016 sent messages were affected, with 24 files in total.
-- HEY's export page says that sent attachments bigger than 20 MB are left out. In one message the largest of 20 files was 5.1 MB, but together they came to 21.2 MB, and none of the 20 was in the export. So the limit seems to apply to the message as a whole.
-- In the other message one file had 23 MB. The three small ones next to it were missing as well.
+- 2 of 1,016 sent messages had links instead of files, 24 files in total. The script downloaded all 24.
+- The 20 MB seem to apply to the message as a whole. In one message the largest of 20 files was 5.1 MB, but together they came to 21.2 MB, and all 20 were links.
+- In the other message one file had 23 MB. The three small ones next to it were links as well.
 - The links open without signing in to HEY, which is how the people you write to can open them. Anyone who has such a link can download the file.
 
 ## How to use it
 
 You need your HEY export (an `.mbox` file) and [Python](../../README.md#running-a-script).
 
-**1. See whether anything is missing.** This step downloads nothing.
+**1. See whether you have such messages.** This step downloads nothing.
 
 ```
 python3 -I hey_attachments.py HEY-emails.mbox you@hey.com HEY-Attachments

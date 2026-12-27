@@ -4,7 +4,7 @@ When you download your data from an online service, something can be missing, an
 
 They come from the hands-on tests on **[arcyve.org](https://arcyve.org)**, where Florian downloads real data from real accounts and writes down what happened.
 
-**[Scripts](#scripts)** · **[Getting started](#getting-started)** · **[Mistakes and changes](#mistakes-and-changes)**
+**[Scripts](#scripts)** · **[Getting started](#getting-started)** · **[Mistakes and changes](#mistakes-and-changes)** · **[License](#license)**
 
 <table>
 <tr>
@@ -46,4 +46,8 @@ If a script gives a wrong result, please open an issue and describe the problem 
 
 The scripts are written with Claude, an AI model by Anthropic, and tried out by Florian.
 
-[License](LICENSE) · [arcyve.org](https://arcyve.org)
+## License
+
+Use, change and share the scripts for free, at home or at work. Selling them, or a product or service that is mainly based on them, is not allowed. The [license](LICENSE) is MIT with the Commons Clause.
+
+[arcyve.org](https://arcyve.org)

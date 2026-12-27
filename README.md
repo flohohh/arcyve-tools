@@ -23,7 +23,7 @@ Sorted by the kind of data, like the services on arcyve.org.
 | Script | What it does | Works with | Tried on real data |
 | --- | --- | --- | --- |
 | **[HEY attachments](email/hey-attachments/)** | Finds attachments that are missing from a HEY export, downloads them and saves complete copies of the messages | HEY | December 2026, Mac |
-| **[MBOX check](email/mbox-check/)** | Counts messages, attachments and replies, and looks for labels | Any MBOX file, for example from HEY or Gmail | December 2026, Mac, HEY export (an earlier version) |
+| **[MBOX check](email/mbox-check/)** | Counts messages, attachments and replies, and looks for labels | Any MBOX file, for example from HEY or Gmail | December 2026, Mac, HEY export |
 
 Automated tests with invented data run on Mac, Windows and Linux after every change.
 

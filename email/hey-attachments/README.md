@@ -6,6 +6,8 @@ HEY exports all your email as one MBOX file. If the attachments of a message you
 
 `hey_attachments.py` adds what the export leaves out. It finds these messages, downloads the files behind the links and writes a complete copy of each message, so the files are in your archive as well.
 
+The whole export, step by step with screenshots: [Get your data out of HEY](https://arcyve.org/services/email/hey/) on arcyve.org.
+
 ## Results from the hands-on test
 
 Florian ran the script on a HEY export with 55,025 messages on 27 December 2026:

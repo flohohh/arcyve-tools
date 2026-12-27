@@ -2,7 +2,7 @@
 
 # Add large attachments to your HEY email export
 
-HEY exports all your email as one MBOX file. Attachments over 20 MB in messages you **sent** are not included, as HEY says on its export page. The export has links to these files instead.
+HEY exports all your email as one MBOX file. If the attachments of a message you **sent** add up to more than about 20 MB, the export has links to HEY instead of the files.
 
 `hey_attachments.py` adds what the export leaves out. It finds these messages, downloads the files behind the links and writes a complete copy of each message, so the files are in your archive as well.
 
@@ -11,7 +11,7 @@ HEY exports all your email as one MBOX file. Attachments over 20 MB in messages 
 Florian ran the script on a HEY export with 55,025 messages on 27 December 2026:
 
 - 2 of 1,016 sent messages had links instead of files, 24 files in total. The script downloaded all 24.
-- The 20 MB seem to apply to the message as a whole. In one message the largest of 20 files was 5.1 MB, but together they came to 21.2 MB, and all 20 were links.
+- HEY's export page says that sent attachments over 20 MB are not included. In this test, the limit applied to all attachments of a message together. In one message the largest of 20 files was 5.1 MB, but together they came to 21.2 MB, and all 20 were links.
 - In the other message one file had 23 MB. The three small ones next to it were links as well.
 - The links open without signing in to HEY, which is how the people you write to can open them. Anyone who has such a link can download the file.
 

@@ -1,0 +1,6 @@
+__pycache__/
+*.mbox
+*.eml
+*.vcf
+*.ics
+.DS_Store
